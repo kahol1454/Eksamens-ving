@@ -48,5 +48,30 @@
             </tr>
         </tfoot>
     </table>
+
+    <h2>Registreringsskjema</h2>
+    <form>
+        <fieldset>
+            <legend>Registrer deg</legend>
+        <label for="navn">Fullt navn:</label>
+        <input type="text" name="navn" id="navn">
+        <label for="fødselsår">Fødselsår:</label>
+        <select name="fødselsår" id="fødselsår">
+            <optgroup label="Gen Z">
+                <option value="1997">1997</option>
+                <option value="2006">2006</option>
+                <option value="2010">2010</option>
+            </optgroup>
+            <optgroup label="Gen Alpha">
+                <option value="2012">2012</option>
+                <option value="2018">2018</option>
+                <option value="2020">2020</option>
+            </optgroup>
+        </select>
+        <label for="interesser">Dine interesser:</label>
+        <textarea name="interesser" id="interesser" rows="4" cols="50"></textarea>
+        <button type="submit">Send inn</button>
+        </fieldset>
+    </form>
 </body>
 </html>
